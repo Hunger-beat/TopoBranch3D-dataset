@@ -1,4 +1,4 @@
-# Multi-Branch Wire Harness Point Cloud Dataset
+# TopoBranch3D Dataset
 
 This dataset contains synthetic wire harness data and real automotive wire harness data. Each sample provides a **processed 4,096-point cloud, a 3D skeleton, and point-wise branch instance labels**.
 

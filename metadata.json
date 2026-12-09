@@ -1,5 +1,5 @@
 {
-  "name": "Multi-Branch Wire Harness Point Cloud Dataset",
+  "name": "TopoBranch3D Dataset",
   "coordinate_units": "metres",
   "point_count": 4096,
   "sample_count": 9080,
