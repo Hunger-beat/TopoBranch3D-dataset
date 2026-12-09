@@ -1,0 +1,29 @@
+{
+  "name": "Multi-Branch Wire Harness Point Cloud Dataset",
+  "coordinate_units": "metres",
+  "point_count": 4096,
+  "sample_count": 9080,
+  "domains": {
+    "synthetic": 9000,
+    "real": 80
+  },
+  "synthetic_structures": 300,
+  "real_harnesses": 9,
+  "synthetic_configurations_per_structure": 30,
+  "splits": {
+    "synthetic_train": 8100,
+    "synthetic_validation": 900,
+    "real_evaluation": 80
+  },
+  "array_keys": [
+    "points",
+    "instance_labels",
+    "skeleton_nodes",
+    "skeleton_edges"
+  ],
+  "instance_labels": "sample-local, contiguous, zero-based; zero is a valid instance",
+  "coordinate_frames": {
+    "synthetic": "simulation frame",
+    "real": "ground-aligned frame"
+  }
+}
